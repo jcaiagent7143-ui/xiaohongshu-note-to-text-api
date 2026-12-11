@@ -1,0 +1,3 @@
+# 一行一条小红书链接（或整段分享文字）。第一条是已缓存的示例笔记，读它 0 积分。
+# One Xiaohongshu link (or share text) per line. The first is a cached sample note: 0 credits.
+https://www.xiaohongshu.com/discovery/item/6a6bf662000000002402de7e?xsec_token=CBCe01s1uyd2C8uMx6ycYcnEwPV5_31OX1u_I19FCSd54=&xsec_source=app_share
